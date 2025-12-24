@@ -1,0 +1,244 @@
+h1 {
+    font-family: 'Delicious Handrawn', cursive;
+    font-size: 75px;
+}
+h2 {
+    font-family: 'Delicious Handrawn', cursive;
+    font-size: 35px;
+}
+p {
+    font-family: 'Righteous', cursive;
+    font-size: 30px;
+}
+* {
+    box-sizing: border-box;
+    zoom: 1;
+}
+.header {
+    background-image: url("./images/header.jpg");
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+body {
+    background-image: url("./images/body.jpg");
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+body, figure {
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.site-logo img {
+    max-width: 240px;
+}
+.header-logo img {
+    max-width: 65px;
+}
+
+.main-nav ul {
+    list-style: none;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 0;
+}
+
+.main-nav li {
+    display: inline-block;
+    padding: 10px 30px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+}
+
+/* Styling below tablet screen size
+for responsive with different table and desktop screen
+width ratio limit: max-width or min-width
+
+For responsive:
+lowest screen size: 320px
+highest screen size: 2400px or more
+
+breakdown screen pixels or screen variations:  
+            320, 480, 540, 640, 768, 800, 
+            940, 1024, 1320, 1440, 1640, 1920, 2400
+
+    Mobile screen:
+    320, 480, 540, 
+
+    Tablet/Kindle Screen:
+    640, 768, 800, 940, 1024,
+
+    Desktop/Large Screen:
+    1320, 1440, 1640, 1920, 2400
+
+*/
+@media screen and (max-width: 768px) {
+    .main-nav li {
+        padding: 10px;
+    }
+}
+
+.main-container {
+    max-width: 1024px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+form {
+    background-color: #F2F2F2;
+    box-shadow: 0 0 22px 0 rgba(0, 0, 0, 0.2);
+    padding: 30px;
+    margin: 30px;
+}
+
+/* Using group selector with comma operator */
+input, 
+textarea {
+    width: 100%;
+}
+
+label {
+    font-weight: 700;
+}
+
+input { height: 38px; }
+textarea { min-height: 120px; }
+
+.field-group {
+    margin: 4px 0;
+    font-family: 'Delicious Handrawn';
+    font-size: 20px;
+}
+
+/* using Attribute selector */
+.button,
+[type*="submit"],
+[type*="reset"] {
+    background-color: green;
+    width: auto;
+    padding: 12px 40px;
+    color: white;
+    font-weight: 500;
+    text-align: center;
+    border: 0;
+    transition: 0.3s;
+    text-decoration: none;
+    font-family: 'Righteous';
+}
+.button:hover,
+[type*="submit"]:hover,
+[type*="reset"]:hover {
+    background-color: darkcyan;
+}
+
+.error {
+    display: block;
+    color: red;
+    font-size: 12px;
+    font-style: italic;
+}
+
+.footer {
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 30px 0;
+    margin-top: 30px;
+    text-align: center;
+}
+table img{
+    max-width: 490px;
+}
+table {
+    background-color: rgb(0, 0, 0);
+    font-family: 'Righteous';
+    color: white;
+}
+.buy-button {
+    font-family: 'Righteous';
+    background-color: limegreen;
+}
+.add-to-cart-button {
+    font-family: 'Righteous';
+    background-color: limegreen;
+}
+.buy-button:hover {
+    font-family: 'Righteous';
+    background-color: aqua;
+}
+.add-to-cart-button:hover {
+    font-family: 'Righteous';
+    background-color: aqua;
+}
+.cheak-out-button {
+    position: absolute;
+    bottom: 100;
+    right: 70;
+    background-color: green;
+    width: auto;
+    padding: 12px 40px;
+    color: white;
+    font-weight: 500;
+    text-align: center;
+    border: 0;
+    transition: 0.3s;
+    text-decoration: none;
+    font-family: 'Righteous';
+    color: black;
+    font-size: 25px;
+}
+.cheak-out-button:hover {
+    font-family: 'Righteous';
+    background-color: aqua;
+    color: black;
+}
+.total {
+    position: absolute;
+    bottom: 120;
+    right: 70;
+    font-size: 50px;
+}
+.cart-product img{
+    max-width: 300px;
+}
+.footer2 {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+    padding: 30px 0;
+    margin-top: 30px;
+    text-align: center;
+}
+ol {
+    font-family: 'Righteous';
+    color: black;
+}
+ol img {
+    max-width: 190px;
+}
+p1 {
+    font-family: 'Righteous', cursive;
+    font-size: 20px;
+}
+.gmail img {
+    max-width: 50px;
+}
+.gmail {
+    font-family: 'Righteous', cursive;
+    font-size: 20px;
+}

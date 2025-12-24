@@ -1,0 +1,105 @@
+<!--Delicious Handrawn Font-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Delicious+Handrawn&display=swap" rel="stylesheet">
+<!--Righteous Font-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | College Project</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="./styles.css" type="text/css" />
+</head>
+<body>
+    <header class="header">
+        <a href="./index.html" title="College Project" class="site-logo">
+            <img src="./images/site-logo.png" alt="College Project" />
+        </a>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="./index.html" title="Home" class="header-logo">
+                        <img src="./images/home.png" alt="Home" />
+                    </a>
+                </li>
+                <li><a href="./products.html" title="Product" class="header-logo">
+                    <img src="./images/product.png" alt="Products" />
+                </a>
+                </li>
+                <li><a href="./cart.html" title="Cart" class="header-logo">
+                    <img src="./images/cart.png" alt="Cart" />
+                </a>
+                </li>
+                <li><a href="./contact.html" title="Contact" class="header-logo">
+                    <img src="./images/contact.png" alt="Contact" />
+                </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main-container">
+        <h2 class="page-title">Contact Us</h2>
+        <!-- 
+            Action: path to the dynamic or server side program
+            Method: Data submission rule 
+                    (visible or hidden when submitting data)
+
+                GET: visible on URL
+                POST: hiddenly submit
+         -->
+        <form action="#" method="POST" name="contact_form">
+            <div class="field-group">
+                <!-- Old method use of label
+                <label>Full Name:
+                    <input type="text" name="fullname" value="" />
+                </label>
+                -->
+                <!-- New method -->
+                <label for="fname">Full Name</label>
+                <input type="text" id="fname" name="fullname" value="" placeholder="Ex: Bob Builder" />
+                <span class="error"></span>
+                <!-- 
+                    Some input types:
+                    text, number, email, checkbox, color, date, submit, 
+                    file, hidden, reset, password, radio, range, tel, time, url etc...
+
+                    --------------
+                    Single line text field: input
+                    Multi line text field: textarea
+                 -->
+            </div>
+            <div class="field-group">
+                <label for="phone">Phone</label>
+                <input type="text" id="phone" name="phone" value="" placeholder="Ex: 9800000000"/>
+            </div>
+            <div class="field-group">
+                <label for="email">E-Mail</label>
+                <input type="text" id="email" name="email" value="" placeholder="Ex: example@email.com"/>
+                <span class="error"></span>
+            </div>
+            <div class="field-group">
+                <label for="addr">Address</label>
+                <input type="text" id="addr" name="addr" value="" placeholder="Ex: Kathmandu"/>
+            </div>
+            <div class="field-group">
+                <label for="msg">Messsage</label>
+                <textarea cols="30" rows="10" id="msg" name="msg" placeholder="Write your message..."></textarea>
+            </div>
+            <div class="field-group">
+                <input class="button" type="submit" value="Send Message" name="submit"/>
+                <button type="reset" name="reset">Reset Form</button>
+            </div>
+            <div class="gmail"><a href="azimation@gmail.com"><img src="./images/gmail.png"/>azimation@gmail.com</a></div>
+        </form>
+    </main>
+    <footer class="footer">
+        <em><strong>&copy;2023 Azimation, All Rights Reserved.</strong></em>
+    </footer>
+    <script src="./scripts.js" type="text/javascript"></script>
+</body>
+</html>
